@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+.env
+*.lif
+*.lof
+*.xlif
+*.tif
+*.tiff
+*.btf
+*.ipynb
+*.csv
+*.png
+*.zip
+Retinal_Analysis*/

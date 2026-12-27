@@ -1,0 +1,9 @@
+streamlit>=1.40,<2
+numpy>=1.26,<3
+pandas>=2.0,<3
+scipy>=1.11,<2
+scikit-image>=0.24,<0.27
+tifffile>=2024.8
+plotly>=5.24,<8
+Pillow>=10,<15
+liffile>=2026.12.12,<2027
